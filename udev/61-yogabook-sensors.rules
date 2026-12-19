@@ -3,8 +3,9 @@
 ACTION!="add|change", GOTO="yogabook_sensors_end"
 SUBSYSTEM!="iio", GOTO="yogabook_sensors_end"
 KERNEL!="iio:device*", GOTO="yogabook_sensors_end"
-ATTR{[dmi/id]product_name}!="Lenovo YB1-X91L", GOTO="yogabook_sensors_end"
+ATTR{[dmi/id]product_name}!="Lenovo YB1-X91L|Lenovo YB1-X91F", GOTO="yogabook_sensors_end"
 
+# The YB1-X91F reports the same instance IDs (display .10/.19, base .11/.20).
 # Assign the four physically identified accelerometers directly from their
 # platform ancestors. This deliberately avoids a custom hwdb-import key.
 KERNELS=="HID-SENSOR-200073.10.auto", ENV{ACCEL_LOCATION}="display", ENV{ACCEL_MOUNT_MATRIX}="1, 0, 0; 0, 1, 0; 0, 0, 1"

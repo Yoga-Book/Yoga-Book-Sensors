@@ -75,7 +75,7 @@ if systemd-hwdb --root="$temporary_root" query \
 	exit 1
 fi
 
-grep -Fq 'ATTR{[dmi/id]product_name}!="Lenovo YB1-X91L"' \
+grep -Fq 'ATTR{[dmi/id]product_name}!="Lenovo YB1-X91L|Lenovo YB1-X91F"' \
 	"$root/udev/61-yogabook-sensors.rules"
 
 echo 'Yoga Book sensor database: PASS'
