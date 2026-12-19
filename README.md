@@ -20,7 +20,7 @@ The project and Debian package are both named `yogabook-sensors`.
 This package contains only:
 
 - a udev rule that adds the platform instance ID to the sensor hwdb key;
-- X91L-scoped display/base accelerometer classifications;
+- display/base accelerometer classifications for the X91L and X91F;
 - physically established display and base accelerometer mount matrices;
 - the X91L SX9310 proximity near threshold reported by the kernel driver.
 - a DMI-restricted thermald policy generated from validated live sysfs paths;
